@@ -1,0 +1,224 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Gill Sans','Gill Sans MT',Calibri,'Trebuchet MS',sans-serif;
+}
+
+a{
+    text-decoration:none;
+}
+
+ul{
+    list-style:none;
+}
+
+#Home{
+    background:#0162be;
+    min-height:100vh;
+    color:#fff;
+    overflow:hidden;
+}
+
+.container{
+    width:85%;
+    margin:auto;
+}
+
+/* ================= NAVBAR ================= */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 0;
+}
+
+.logo{
+    width:180px;
+}
+
+nav ul{
+    display:flex;
+}
+
+nav ul li a{
+    color:#fff;
+    padding:18px;
+    font-size:18px;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#ffe600;
+}
+
+/* ================= CONTENT ================= */
+
+.content{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    min-height:70vh;
+}
+
+/* Text */
+
+.text{
+    width:40%;
+}
+
+.text h1{
+    font-size:60px;
+    line-height:1.2;
+    margin-bottom:20px;
+}
+
+.text h1 span{
+    font-size:80px;
+}
+
+.text p{
+    font-size:18px;
+    line-height:1.7;
+    margin-bottom:30px;
+}
+
+/* Button */
+
+.btn{
+    display:inline-block;
+    background:#fff;
+    color:#0162be;
+    padding:12px 30px;
+    border-radius:30px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#ffe600;
+    color:#000;
+}
+
+/* Pepsi Image */
+
+.image{
+    width:40%;
+    text-align:center;
+}
+
+.image img{
+    width:280px;
+    transition:.4s;
+}
+
+.image img:hover{
+    transform:scale(1.05);
+}
+
+/* Social */
+
+.social{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.social a{
+    color:#fff;
+    font-size:28px;
+    transition:.3s;
+}
+
+.social a:hover{
+    color:#ffe600;
+    transform:scale(1.2);
+}
+
+/* ================= FLAVORS ================= */
+
+.flavors{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:50px;
+    padding:20px 0 40px;
+}
+
+.flavors img{
+    width:70px;
+    cursor:pointer;
+    transition:.4s;
+}
+
+.flavors img:hover{
+    transform:translateY(-12px) scale(1.15);
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:900px){
+
+nav{
+    flex-direction:column;
+}
+
+nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+    margin-top:20px;
+}
+
+.content{
+    flex-direction:column;
+    text-align:center;
+    gap:40px;
+    padding:40px 0;
+}
+
+.text{
+    width:100%;
+}
+
+.image{
+    width:100%;
+}
+
+.image img{
+    width:220px;
+}
+
+.social{
+    flex-direction:row;
+    justify-content:center;
+}
+
+.text h1{
+    font-size:45px;
+}
+
+.text h1 span{
+    font-size:60px;
+}
+
+.flavors{
+    gap:30px;
+}
+
+.flavors img{
+    width:55px;
+}
+
+}
+
+#view-products{
+font-style: initial;
+font-size: 20px;
+font-weight: bold;
+background-color:green;
+color: white;
+}

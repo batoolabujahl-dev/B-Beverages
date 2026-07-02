@@ -1,0 +1,87 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* خلفية gradient جميلة */
+    background: linear-gradient(135deg, #004B93, #66a6ff);
+}
+
+/* الكرت الزجاجي */
+.contact{
+    width: 380px;
+    padding: 30px;
+    border-radius: 20px;
+
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(255,255,255,0.3);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+
+    text-align: center;
+    color: white;
+
+    transition: 0.3s;
+}
+
+.contact:hover{
+    transform: translateY(-8px);
+}
+
+/* العنوان */
+.contact h1{
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+/* النص */
+.contact-info p{
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+/* الروابط */
+.contact-info a{
+    color: #ffeb3b;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* الفورم */
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+/* الحقول */
+input, textarea{
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+}
+
+/* الزر */
+button{
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+
+    background: #ffeb3b;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover{
+    background: #fff176;
+    transform: scale(1.05);
+}
