@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock - Multiple Time Zones</title>
+    <link rel="stylesheet" href="clock.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>⏰ Digital Clock - World Time Zones</h1>
+    
+    <div class="clocks-grid">
+        <!-- New York -->
+        <div class="clock-card">
+            <div class="timezone-label">🗽 New York</div>
+            <div class="timezone-info">EST/EDT (UTC-5/-4)</div>
+            <div class="digital-clock" id="clock-ny">00:00:00</div>
+        </div>
+
+        <!-- London -->
+        <div class="clock-card">
+            <div class="timezone-label">🇬🇧 London</div>
+            <div class="timezone-info">GMT/BST (UTC+0/+1)</div>
+            <div class="digital-clock" id="clock-london">00:00:00</div>
+        </div>
+
+        <!-- Paris -->
+        <div class="clock-card">
+            <div class="timezone-label">🇫🇷 Paris</div>
+            <div class="timezone-info">CET/CEST (UTC+1/+2)</div>
+            <div class="digital-clock" id="clock-paris">00:00:00</div>
+        </div>
+
+        <!-- Dubai -->
+        <div class="clock-card">
+            <div class="timezone-label">🇦🇪 Dubai</div>
+            <div class="timezone-info">GST (UTC+4)</div>
+            <div class="digital-clock" id="clock-dubai">00:00:00</div>
+        </div>
+
+        <!-- Tokyo -->
+        <div class="clock-card">
+            <div class="timezone-label">🇯🇵 Tokyo</div>
+            <div class="timezone-info">JST (UTC+9)</div>
+            <div class="digital-clock" id="clock-tokyo">00:00:00</div>
+        </div>
+
+        <!-- Sydney -->
+        <div class="clock-card">
+            <div class="timezone-label">🇦🇺 Sydney</div>
+            <div class="timezone-info">AEST/AEDT (UTC+10/+11)</div>
+            <div class="digital-clock" id="clock-sydney">00:00:00</div>
+        </div>
+
+        <!-- Amman (Jordan) -->
+        <div class="clock-card">
+            <div class="timezone-label">🇯🇴 Amman</div>
+            <div class="timezone-info">EET/EEST (UTC+2/+3)</div>
+            <div class="digital-clock" id="clock-amman">00:00:00</div>
+        </div>
+
+        <!-- Bangkok -->
+        <div class="clock-card">
+            <div class="timezone-label">🇹🇭 Bangkok</div>
+            <div class="timezone-info">ICT (UTC+7)</div>
+            <div class="digital-clock" id="clock-bangkok">00:00:00</div>
+        </div>
+
+        <!-- São Paulo -->
+        <div class="clock-card">
+            <div class="timezone-label">🇧🇷 São Paulo</div>
+            <div class="timezone-info">BRT/BRST (UTC-3/-2)</div>
+            <div class="digital-clock" id="clock-saopaulo">00:00:00</div>
+        </div>
+    </div>
+
+    <div class="info-section">
+        <p>⏳ <strong>Local Time:</strong> <span id="local-time">--:--:--</span></p>
+        <p>🌍 <strong>UTC Time:</strong> <span id="utc-time">--:--:--</span></p>
+    </div>
+
+</div>
+
+<script src="clock.js"></script>
+
+</body>
+</html>
